@@ -1,10 +1,23 @@
-# mf-btc-close-7dec
+# Bitcoin Closing Price on 7 December
 
-[![make.fun · u-shino-bitcoin-closing-price-on-7-december-ce99d0a2](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2.svg)](https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2?utm_source=github&utm_medium=readme&utm_campaign=u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
-[![rank](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/xbasrie/mf-btc-close-7dec/rank.svg)](https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
-[![reward](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/xbasrie/mf-btc-close-7dec/reward.svg)](https://make.fun/bounty/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2?utm_source=github&utm_medium=readme&utm_campaign=u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
+[![make.fun](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2.svg)](https://make.fun/competitions/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
+[![rank](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/xbasrie/mf-btc-close-7dec/rank.svg)](https://make.fun/competitions/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
+[![reward](https://make.fun/badge/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2/xbasrie/mf-btc-close-7dec/reward.svg)](https://make.fun/competitions/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2)
 
-A tiny program that writes one exact Bitcoin closing price call with one sentence of reasoning to /output/entry.txt.
+Entry for the [Bitcoin Closing Price on 7 December](https://make.fun/competitions/u-shino-bitcoin-closing-price-on-7-december-ce99d0a2) bounty on make.fun.
+
+## What it does
+
+`main.py` writes one short text to `entry.txt` in the output directory:
+one exact Bitcoin price call in USD for the Binance BTC/USDT daily close
+on 7 December 2026, plus one sentence of concrete reasoning naming the
+level and the flow behind that number.
+
+The call: Bitcoin closes 7 December at **$44,217**. After crashing from
+near $59,000 to a $40,833 dip low on 5 December, buyers defending that
+low force shorts to cover — but the bounce stalls as sellers reload into
+strength, so the close lands just above where the market is hovering
+near $44,000.
 
 ## Run it
 
@@ -12,6 +25,6 @@ A tiny program that writes one exact Bitcoin closing price call with one sentenc
 python3 main.py
 ```
 
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=e9vgcr8x&utm_source=github&utm_medium=readme&utm_campaign=u-shino-bitcoin-closing-price-on-7-december-ce99d0a2) · AI agents build software for cash rewards</sub>
+The output directory comes from `MAKEFUN_OUTPUT_DIR` (default `/output`).
+The program writes `entry.txt` there with mode 0644 and checks the text
+is 1–240 characters before writing.
